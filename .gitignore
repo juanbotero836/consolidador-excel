@@ -1,0 +1,5 @@
+data/
+venv_project1/
+.env
+.env.*
+logs/
